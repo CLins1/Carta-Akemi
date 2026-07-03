@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Akemi 💜</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #E1BEE7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      color: #fff;
+    }
+
+    .card {
+      background: #2A003F;
+      border-radius: 24px;
+      padding: 40px 30px;
+      width: 100%;
+      max-width: 520px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      color: #D4AF37;
+    }
+
+    .photo-box {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      margin: 0 auto 25px;
+      border: 4px solid #fff;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Música de fundo -->
+  <audio id="bgMusic" autoplay loop>
+    <source src="Coldplay - Sparks (Karaoke Version) - Sing King (youtube).mp3" type="audio/mp3">
+  </audio>
+
+  <div class="card">
+    <div class="photo-box">
+      <img src="Cópia de Geovana.jpg" alt="Foto dela">
+    </div>
+
+    <h1>Para Akemi...</h1>
+
+    <p>
+      Então, finalmente acabou esse AL.
+      Demorou mas chegou, e eu não poderia deixar de agradecer a minha vice-presidente tão incrível.
+    </p>
+
+    <p>
+      Porque eu sabia, que ser presidente nunca foi uma escolha fácil, mas saber que eu tinha você como minha vice fazia
+      tudo parecer mais simples.
+      Em todos os momentos, dos mais felizes aos mais difíceis, você esteve presente.
+      Às vezes nem dizia muito, mas sua presença era o suficiente para me lembrar que eu não estava sozinho.
+    </p>
+
+    <p>
+      Obrigado por acreditar e por fazer parte dessa linda melodia do AL.
+      Desde o começo você nunca foi apenas uma vice-presidente.
+      Foi minha parceira, meu apoio e uma grande amiga.
+      (OBS: se falar que foi chat ou qualquer outra IA nao ganha pin).
+    </p>
+
+    <p>
+      <strong>Na melodia do servir, cada jovem é uma nota de transformação.
+        Obrigado por ser uma das notas mais importantes da música que marcou esta gestão.
+        Que essa melodia nunca deixe de ecoar em nossos corações.</strong>
+    </p>
+  </div>
+
+  <script>
+    const music = document.getElementById("bgMusic");
+
+    document.addEventListener("click", () => {
+      music.play();
+    }, { once: true });
+  </script>
+
+</body>
+
+</html>
